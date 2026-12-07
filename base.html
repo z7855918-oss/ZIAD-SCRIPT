@@ -1,0 +1,7 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}ZIAD SCRIPT{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><nav><a class="brand" href="/">ZIAD <span>SCRIPT</span></a><div>
+{% if user() %}<a href="/dashboard">حسابي</a>{% if user()['is_admin'] %}<a href="/admin">الإدارة</a>{% endif %}<a href="/logout">خروج</a>
+{% else %}<a href="/login">دخول</a><a href="/register">إنشاء حساب</a>{% endif %}</div></nav>
+<main>{% with messages=get_flashed_messages() %}{% if messages %}<div class="messages">{% for m in messages %}<p>{{m}}</p>{% endfor %}</div>{% endif %}{% endwith %}
+{% block content %}{% endblock %}</main><footer>ZIAD SCRIPT · خدمة اشتراك شهرية</footer></body></html>

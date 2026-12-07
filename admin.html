@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<div class="panel"><h2>لوحة الإدارة</h2><h3>طلبات الدفع</h3>
+{% for p in payments %}<div class="item"><p>#{{p['id']}} — {{p['username']}} — {{p['transaction_ref']}} — <b>{{p['status']}}</b></p>{% if p['status']=='pending' %}<form class="inline" method="post" action="/admin/payment/{{p['id']}}/approve"><button>تأكيد الدفع</button></form><form class="inline" method="post" action="/admin/payment/{{p['id']}}/reject"><button class="danger">رفض</button></form>{% endif %}</div>{% else %}<p>لا توجد طلبات.</p>{% endfor %}
+<h3>الأعضاء</h3>{% for m in members %}<p>{{m['username']}} — {{m['subscription_until'] or 'بدون اشتراك'}}</p>{% endfor %}</div>{% endblock %}

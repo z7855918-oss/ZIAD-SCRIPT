@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}<div class="panel"><h2>الاشتراك الشهري</h2><div class="price">200 <small>جنيه / 30 يوماً</small></div>
+<p>حوّل المبلغ إلى محفظة فودافون كاش التالية:</p><div class="number">{{vodafone_number}}</div>
+<p class="notice">بعد التحويل، أدخل رقم العملية. سيظل الطلب قيد المراجعة حتى يتم التأكد من وصول المبلغ فعلياً.</p>
+<form method="post"><label>رقم العملية / المرجع</label><input name="transaction_ref" minlength="4" required><button>إرسال طلب المراجعة</button></form></div>{% endblock %}

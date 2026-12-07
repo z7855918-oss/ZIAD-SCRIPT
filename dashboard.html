@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}<div class="panel"><h2>لوحة المستخدم</h2><p>مرحباً، <b>{{user()['username']}}</b></p>
+<p>حالة الاشتراك: {% if active %}<span class="good">نشط</span>{% else %}<span class="bad">غير نشط</span>{% endif %}</p>
+{% if user()['subscription_until'] %}<p>ينتهي في: {{user()['subscription_until']}}</p>{% endif %}
+<a class="btn" href="/subscribe">الاشتراك بـ200 جنيه</a> {% if active %}<a class="btn secondary" href="/service">فتح الخدمة</a>{% endif %}
+<h3>طلبات الدفع</h3>{% for p in payments %}<p>طلب #{{p['id']}} — {{p['status']}} — مرجع: {{p['transaction_ref']}}</p>{% else %}<p>لا توجد طلبات بعد.</p>{% endfor %}</div>{% endblock %}

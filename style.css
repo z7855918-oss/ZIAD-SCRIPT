@@ -1,0 +1,12 @@
+:root{--gold:#d6b35c;--bg:#090909;--panel:#151515;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f5;font-family:Arial,Tahoma,sans-serif;line-height:1.7}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;border-bottom:1px solid #292929;gap:15px;flex-wrap:wrap}
+a{color:var(--gold);text-decoration:none;margin-left:14px}.brand{font-size:22px;font-weight:bold;color:#fff}.brand span,h1 span{color:var(--gold)}
+main{max-width:1000px;margin:35px auto;padding:0 18px;min-height:72vh}.hero{text-align:center;padding:65px 15px;background:linear-gradient(145deg,#171717,#090909);border:1px solid #3b321e;border-radius:22px}
+.eyebrow{color:var(--gold);letter-spacing:4px}h1{font-size:clamp(38px,8vw,68px);margin:8px}.price{font-size:42px;color:var(--gold);font-weight:bold;margin:22px}.price small{font-size:15px;color:#ddd}
+.btn,button{display:inline-block;background:var(--gold);color:#111;border:0;padding:12px 22px;border-radius:9px;font-weight:bold;cursor:pointer;font-size:15px}.secondary{background:#333;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:20px}.grid article,.panel{background:var(--panel);border:1px solid #303030;border-radius:15px;padding:22px;margin-bottom:18px}
+.panel{max-width:720px;margin:25px auto}.panel h2,.panel h3{color:var(--gold)}label{display:block;margin:12px 0 5px}input{width:100%;padding:13px;background:#090909;color:#fff;border:1px solid #444;border-radius:8px;margin-bottom:8px}
+form button{margin-top:12px}.messages,.notice{background:#292313;border:1px solid #6d592a;color:#f3dfaa;padding:12px;border-radius:9px}
+.number{font-size:22px;color:var(--gold);font-weight:bold;direction:ltr;text-align:center;padding:12px}.good{color:#75d69a}.bad,.danger{color:#ff8c8c}.danger{background:#6b2525;color:#fff}.item{padding:10px 0;border-bottom:1px solid #333}.inline{display:inline-block;margin-left:8px}.muted,footer{color:var(--muted)}footer{text-align:center;padding:22px;border-top:1px solid #292929}
+@media(max-width:600px){nav{padding:14px 5%}.hero{padding:42px 12px}.price{font-size:35px}}
